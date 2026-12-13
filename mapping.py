@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """
-Script Pembuat Peta Informasi Gempabumi - BMKG
-Stasiun Geofisika Kelas I Deli Serdang
+Script Pembuat Peta Informasi Gempabumi
 
 Alur:
 1. Baca parameter gempa dari inputpeta.txt
@@ -63,7 +62,7 @@ MAP_SIZE            = 700
 PAGE_WIDTH          = 750
 PAGE_HEIGHT         = 860
 
-STASIUN             = "Stasiun Geofisika Kelas I Deli Serdang"
+STASIUN             = ""
 
 # ============================================================
 # 3. FUNGSI BANTUAN GEOGRAFIS
