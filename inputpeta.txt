@@ -1,0 +1,1 @@
+2026-11-20 17:03:34;;earthquake;2.8;M;34;0.6;118;2.56 N;97.79 E;35 km;-;V;;0;BMKG-DSI;scolv@scclient;Northern Sumatra, Indonesia;bmg2026wtlg
