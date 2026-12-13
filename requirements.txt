@@ -1,0 +1,19 @@
+# AutoEQInfoMap - Python Dependencies
+
+# Interactive mapping
+folium
+
+# Browser automation
+selenium
+webdriver-manager
+
+# Image processing
+Pillow
+
+# Scientific computing and plotting
+matplotlib
+numpy
+
+# Geospatial data processing and mapping
+geopandas
+Cartopy
