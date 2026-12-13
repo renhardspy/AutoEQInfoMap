@@ -235,19 +235,6 @@ The image outputs can be used for earthquake information documentation, reportin
 
 ---
 
-## Applications
-
-AutoEQInfoMap can be used for:
-
-- Earthquake information map generation.
-- Seismic event documentation.
-- Geographic visualization of earthquake epicenters.
-- Active fault and tectonic context visualization.
-- Supporting earthquake information dissemination.
-- Seismological data visualization and reporting.
-
----
-
 ## Project Scope and Limitations
 
 AutoEQInfoMap is designed as an automated earthquake mapping and visualization tool.
